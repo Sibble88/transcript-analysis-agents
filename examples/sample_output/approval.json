@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "reviewer": "Example Reviewer",
+  "note": "This brief has been reviewed and is approved.",
+  "override": false,
+  "status_at_decision": "validated",
+  "reason": null,
+  "ts": "2026-11-30T18:21:29"
+}

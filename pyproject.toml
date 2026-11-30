@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transcript-analysis-agents"
+version = "0.1.0"
+description = "Multi-agent prototype that turns fictional expert-call transcripts and public data into a verified, human-approved brief."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["anthropic", "python-dotenv", "requests"]
+
+[project.optional-dependencies]
+test = ["httpx"]
+
+[project.scripts]
+transcript-agents = "transcript_agents.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
